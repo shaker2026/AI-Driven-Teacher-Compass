@@ -1,0 +1,35 @@
+{
+  "sha256_source_files": {
+    "compare_teacher_compass.py": "7cc3e5d07146d52aeff9a27a899970855a92ab18b452fc8ec71e0a14045c0b18",
+    "data_tools/prepare_word_inputs.py": "9bfd39afa63318dce717006f6e788ab9637b02e52c0b638767717fa1dbefd36d",
+    "data_tools/select_asap_essays.py": "b42cddf8ded841f6cc4e399f244ebe927248b53f00c82846fdc4812669b80356",
+    "examples/create_demo_input.py": "233565e7efc3ac2cad0374604ca00c67f85ac8d9fa3666e1d8a3223f9e5abef9",
+    "modules/comprehension_analyzer.py": "26151357e3a27b20a9c04c071dbed41c3a4aed9ba56349628c5ccaa9783a170b",
+    "modules/grammar_analyzer.py": "46e4230bfaa5b7786dfcf4a8934d25c11232e605ae65fd2a9dc003747c497b07",
+    "modules/syntax_analyzer.py": "2597a645bdb22b2757fdf10d3062cdd97d0bfbc7b473cf7169f98d5204c41d2c",
+    "modules/vocabulary_analyzer.py": "799abd01aed7a6e5c9268efc61c5dc7d8e2244b221ab6d61ee14e5ef380df24c",
+    "modules/writing_analyzer.py": "3fd069297a3ab376fab2c8a39e9d980923f03f5a528a9f25dcf1cd6d62257233",
+    "multi_student_diagnostic.py": "52854cc10788680a02e9cb2cc7b7d81ee4d318c334b18bc94ba11967294b6b77",
+    "multi_student_diagnostic_research.py": "ba78205daf0b8e6ef6b244492ea0efe220b0a44d97205aee38c902525d960827",
+    "syntax_revision/validate_syntax_revision.py": "2afc80333cfaf7fc4741ec76bf3f19b89861a21219946612a083aeaef6926d62",
+    "teacher_comparison_4/compare_four_teachers.py": "e5feafdf2ab51b350c28c8376d2cc846966e877a587d7dbbcaf4b9355a51c430",
+    "teacher_comparison_4/compare_teacher_compass_v1_reference.py": "7cc3e5d07146d52aeff9a27a899970855a92ab18b452fc8ec71e0a14045c0b18",
+    "tests/baselines/syntax_analyzer_original.py": "0aa31f712a2a34dac9633cfa6821f78ec1765a00a3add26c1a0fcf980a0d50e8",
+    "tests/check_aggregate_results.py": "e63dae3ee6a3f1e7737171143a7ce2b39f5c4a70293bc85800dc124a79c6fbfd",
+    "tests/check_reading.py": "18c9461885aed981cf9dbc1272693fa0ed18e414a5483f829d2dbd63e75fc487",
+    "tests/run_regression_checks.py": "1e8b32003574b910ab8ffe80fb9316425c09adf1c5d4d4eaf5ec2838fdbb9392",
+    "vocabulary_revision/validate_vocabulary_revision.py": "458a93889df6361f9af047e85098b200e0e5d0e1df7946335ce67f55e0cd98d1",
+    "writing_revision/validate_writing_revision.py": "5880fabb2ec9d58201e8244e7bfe3641a7cc650ed820ce74bdf49b0b6a50c67a"
+  },
+  "verified_against_study_manifests": [
+    "compare_teacher_compass.py",
+    "modules/grammar_analyzer.py",
+    "modules/syntax_analyzer.py",
+    "modules/vocabulary_analyzer.py",
+    "modules/writing_analyzer.py",
+    "multi_student_diagnostic_research.py",
+    "teacher_comparison_4/compare_four_teachers.py",
+    "teacher_comparison_4/compare_teacher_compass_v1_reference.py"
+  ],
+  "notes": "Hashes of source code only. The code named in verified_against_study_manifests matched the recorded freeze/four-teacher comparison hashes. Other files are archived uploaded or project-support source, not individually verified against the study freeze."
+}

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this research source code, please cite the associated manuscript."
+title: "AI-Driven Teacher Compass: An Evidence-Aware Multidimensional English Diagnostic Framework to Support K–12 Literacy in Michigan, USA"
+type: software
+authors:
+  - given-names: Shaker Ibrahim Okla
+    family-names: Nawasra
+    affiliation: Eastern Michigan University
+  - given-names: Tauheed Khan
+    family-names: Mohd
+    affiliation: Eastern Michigan University
+version: "0.1.0"

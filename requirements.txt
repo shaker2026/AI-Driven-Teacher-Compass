@@ -1,0 +1,13 @@
+# Direct dependencies derived from the supplied environment snapshot.
+# Install en_core_web_sm 3.8.0 separately as described in README.
+spacy==3.8.15
+errant==3.0.2
+transformers==5.15.0
+torch==2.13.0
+accelerate==1.14.0
+lexicalrichness==0.5.1
+python-docx==1.2.0
+openpyxl==3.1.5
+numpy==2.4.6
+pandas==3.0.5
+scipy==1.17.1
