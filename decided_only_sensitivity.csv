@@ -1,0 +1,6 @@
+﻿scope,units,reference_definite,reference_inconclusive,model_review_only_definite_ref,model_definite_coverage,TP,FP,FN,TN,precision,recall,F1,specificity,accuracy,all_category_units
+Overall,754,620,134,0,1.0,111,93,36,380,0.544118,0.755102,0.632479,0.803383,0.791935,850
+Grammar,550,463,87,0,1.0,101,74,23,265,0.577143,0.814516,0.675585,0.781711,0.790497,550
+Syntax,116,84,32,0,1.0,6,8,3,67,0.428571,0.666667,0.521739,0.893333,0.869048,150
+Vocabulary,12,8,4,0,1.0,2,6,0,0,0.25,1.0,0.4,0.0,0.25,50
+Writing Skills,76,65,11,0,1.0,2,5,10,48,0.285714,0.166667,0.210526,0.90566,0.769231,100
